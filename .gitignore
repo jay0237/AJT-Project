@@ -1,0 +1,65 @@
+# Compiled class files
+*.class
+build/
+bin/
+out/
+target/
+
+# Eclipse
+.settings/
+.classpath
+.project
+.metadata/
+*.launch
+*.pydevproject
+.cproject
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# NetBeans
+nbproject/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Server
+*.war
+*.ear
+*.jar
+!WebContent/WEB-INF/lib/*.jar
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+.*.sw?
+
+# Application specific
+WebContent/WEB-INF/lib/mysql-connector-java*.jar
+
